@@ -8,3 +8,7 @@ Welcome to the git-guide wiki!
 2. point two
 
 `$code block`
+
+`
+***
+`
